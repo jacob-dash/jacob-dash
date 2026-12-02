@@ -1,5 +1,3 @@
-### Hi there
-
 I'm a full-stack developer with an interest in cybersecurity. I enjoy building software that solves real, everyday problems, from native Windows apps and game injections to backend services and AI tooling.
 
 Right now I'm maintaining **[NewsMap](https://github.com/ru-dash/NewsMap)**, an open-source, AI-curated live world news map focused on minimizing bias from the news. A few of my other projects are pinned below.
@@ -28,7 +26,7 @@ Right now I'm maintaining **[NewsMap](https://github.com/ru-dash/NewsMap)**, an 
 <br/>
 
 <p align="center">
-  <img src="https://count.getloli.com/@ru-dash?name=ru-dash&theme=moebooru&padding=7&offset=0&align=top&scale=0.8&pixelated=1&darkmode=auto" alt="Profile views" />
+  <img src="https://count.getloli.com/@ru-dash?name=ru-dash&theme=moebooru&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="Profile views" width="220" />
   <br/>
   <sub>profile views</sub>
 </p>
