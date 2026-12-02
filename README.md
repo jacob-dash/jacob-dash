@@ -4,6 +4,8 @@ I'm a full-stack developer with an interest in cybersecurity. I enjoy building s
 
 Right now I'm maintaining **[NewsMap](https://github.com/ru-dash/NewsMap)**, an open-source, AI-curated live world news map focused on minimizing bias from the news. A few of my other projects are pinned below.
 
+#### Languages
+
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square)
 ![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white&style=flat-square)
 ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white&style=flat-square)
@@ -12,7 +14,9 @@ Right now I'm maintaining **[NewsMap](https://github.com/ru-dash/NewsMap)**, an 
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?logo=cplusplus&logoColor=white&style=flat-square)
 ![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white&style=flat-square)
 ![HTML/CSS](https://img.shields.io/badge/HTML%2FCSS-E34F26?logo=html5&logoColor=white&style=flat-square)
-<br/>
+
+#### Tools
+
 ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white&style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat-square)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white&style=flat-square)
@@ -20,3 +24,11 @@ Right now I'm maintaining **[NewsMap](https://github.com/ru-dash/NewsMap)**, an 
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=flat-square)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white&style=flat-square)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white&style=flat-square)
+
+<br/>
+
+<p align="center">
+  <img src="https://count.getloli.com/@ru-dash?name=ru-dash&theme=moebooru&padding=7&offset=0&align=top&scale=0.8&pixelated=1&darkmode=auto" alt="Profile views" />
+  <br/>
+  <sub>profile views</sub>
+</p>
