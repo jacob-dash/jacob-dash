@@ -26,7 +26,5 @@ Right now I'm maintaining **[NewsMap](https://github.com/ru-dash/NewsMap)**, an 
 <br/>
 
 <p align="center">
-  <img src="https://count.getloli.com/@ru-dash?name=ru-dash&theme=moebooru&padding=7&offset=0&align=top&scale=1&pixelated=0&darkmode=0" alt="Profile views" width="100%" />
-  <br/>
-  <sub>profile views</sub>
+  <img src="https://count.getloli.com/@ru-dash?name=ru-dash&theme=moebooru&padding=7&offset=0&align=top&scale=1&pixelated=0&darkmode=0" alt="Profile views" width="80%" />
 </p>
