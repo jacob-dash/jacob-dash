@@ -1,4 +1,4 @@
-I'm a full-stack developer with an interest in cybersecurity. I enjoy building software that solves real, everyday problems, from native Windows apps and game injections to backend services and AI tooling.
+I'm a full-stack developer with an interest in cybersecurity. I enjoy building software that solves real, everyday problems, from game injections to backend services and AI tooling.
 
 Right now I'm maintaining **[NewsMap](https://github.com/ru-dash/NewsMap)**, an open-source, AI-curated live world news map focused on minimizing bias from the news. A few of my other projects are pinned below.
 
