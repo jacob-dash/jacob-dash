@@ -1,6 +1,6 @@
 > [!IMPORTANT]
 > Many of my projects are hosted under the `spherein.space` domain rely on privately maintained infrastructure that is not publicly available.
-> If you intend to self-host any of those projects, because I have been asked, you may need to configure create an issue or reach out on discord.
+> If you intend to self-host any of those projects, you may need to configure create an issue or reach out on discord.
 
 I'm a full-stack developer with an interest in cybersecurity. I enjoy building software that solves real, everyday problems, from game injections to backend services and AI tooling.
 
