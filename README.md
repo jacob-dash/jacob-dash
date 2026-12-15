@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> Many of my projects are hosted under the `spherein.space` domain rely on privately maintained infrastructure that is not publicly available.
+> If you intend to self-host any of those projects, because I have been asked, you may need to configure create an issue or reach out on discord.
+
 I'm a full-stack developer with an interest in cybersecurity. I enjoy building software that solves real, everyday problems, from game injections to backend services and AI tooling.
 
 Right now I'm maintaining **[NewsMap](https://github.com/jacob-dash/NewsMap)**, an open-source, AI-curated live world news map focused on minimizing bias from the news. A few of my other projects are pinned below.
@@ -22,13 +26,3 @@ Right now I'm maintaining **[NewsMap](https://github.com/jacob-dash/NewsMap)**, 
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=flat-square)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white&style=flat-square)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white&style=flat-square)
-
-> [!IMPORTANT]
-> Many of my projects hosted under the `spherein.space` domain rely on 
-> privately maintained services and infrastructure that are not publicly available.
-> If you intend to self-host any of those projects, because I have been asked, you may need to configure 
-> your own authentication server and supporting services.
->
-> While I do not typically provide dedicated support for my personal projects,
-> feel free to open an issue in the relevant repository or reach out to me 
-> on Discord with any questions.
