@@ -23,8 +23,4 @@ Right now I'm maintaining **[NewsMap](https://github.com/jacob-dash/NewsMap)**, 
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white&style=flat-square)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white&style=flat-square)
 
-<br/>
-
-<p align="center">
-  <img src="https://count.getloli.com/@ru-dash?name=ru-dash&theme=moebooru&padding=7&offset=0&align=top&scale=1&pixelated=0&darkmode=0" alt="Profile views" width="80%" />
-</p>
+<br/
